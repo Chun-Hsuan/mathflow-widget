@@ -31,8 +31,8 @@ final class NoteCss {
             + "th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;min-width:96px}"
             + "th{background:var(--accent-soft);text-align:left;white-space:nowrap}"
             // math notes: question box, red marks, figures, formulas that may be wider than the screen
-            + ".q{margin:4px 0 14px;padding:12px 14px;background:var(--panel);border:1px solid var(--line);"
-            + "border-radius:12px;font-size:17.5px;color:var(--muted)}"
+            + ".q{margin:4px 0 16px;padding:2px 0 14px 14px;border-left:3px solid var(--line);"
+            + "border-bottom:1px solid var(--line);font-size:17.5px;color:var(--muted)}"
             + ".red{color:#B3261E;font-weight:700}"
             + ".fig{margin:12px 0;text-align:center}.fig img{max-width:100%;height:auto}"
             + ".katex{font-size:1.06em}";
