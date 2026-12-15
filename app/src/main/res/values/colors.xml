@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 墨灰、淺色 -->
+    <color name="bg">#F9F8F5</color>
+    <color name="fg">#1B1F24</color>
+    <color name="fg_soft">#2F3640</color>
+    <color name="muted">#5A6370</color>
+    <color name="line">#DCE0E6</color>
+    <color name="accent">#3A3F47</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="widget_bg">#111714</color>
+    <color name="widget_title">#FFFFFF</color>
+    <color name="widget_core">#BCC1C8</color>
+    <color name="icon_bg">#3A3F47</color>
+</resources>

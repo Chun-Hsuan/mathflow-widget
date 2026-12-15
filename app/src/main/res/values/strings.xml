@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">數學筆記</string>
+    <string name="widget_desc">每次顯示一則數學筆記或問題，讀完按住 Done 就換下一則</string>
+    <string name="understood">Done</string>
+    <string name="close">Close</string>
+    <string name="library_title">筆記庫</string>
+    <string name="search_entry">搜尋</string>
+    <string name="star_add_title">加入星號？</string>
+    <string name="star_add_body">這則會出現在筆記庫的「星號」裡，方便之後找。</string>
+    <string name="star_add">加入</string>
+    <string name="star_remove_title">移除星號？</string>
+    <string name="star_remove_body">這則會從筆記庫的「星號」裡拿掉。</string>
+    <string name="star_remove">移除</string>
+    <string name="cancel">取消</string>
+    <string name="end_title">That\'s all for today.</string>
+    <string name="end_body">See you tomorrow.</string>
+    <string name="shortcut_color">設定</string>
+    <string name="settings_title">設定</string>
+    <string name="loading">載入中</string>
+    <string name="empty_title">還沒有筆記</string>
+    <string name="empty_body">筆記檔案是空的。新增筆記後，打開這個 App 就會同步。</string>
+    <string name="preview_type">三角</string>
+    <string name="preview_title">10cos²x−3 振幅是 10？</string>
+    <string name="preview_core">cos²x 前面的係數就是振幅嗎？</string>
+</resources>
