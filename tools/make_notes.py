@@ -91,22 +91,10 @@ def tech_md(t):
     return "\n\n".join(parts) + "\n"
 
 
-# Corrections found by the independent check (12/15). Applied here only; the student's
-# own notes file is not touched.
-NOTE_FIX = {
-    "n31": [("題目常讓你化到最後一列，是因為最後一列就決定解的個數：",
-             "化成階梯形（三元一次）後，最後一列決定解的個數（前提是其他列沒有 $\\left[\\begin{array}{ccc|c}0&0&0&k\\end{array}\\right]$、$k\\ne0$ 這種矛盾）："),
-            ("・最後一列還有未知數的係數：唯一解", "・最後一列還有未知數的係數，而且三個未知數各有一個領頭係數：唯一解")],
-    "n33": [("把所有元化成", "把所有元素化成")],
-    "n72": [("外積的長度一定是正的，內積不加絕對值", "外積的長度一定 ≥ 0，內積不加絕對值")],
-    "n75": [("只有正四面體的對稜一定垂直，一般的歪斜線內積不一定是 $0$。",
-             "正四面體的對稜一定垂直；一般四面體的對稜、一般的歪斜線，內積不一定是 $0$。")],
-    "n77": [("直線垂直平面：投影是一點。", "直線垂直平面：投影是一點。\n直線就在平面上：投影就是它自己。")],
-}
-TECH_FIX = {
-    "技-01": ("misconceptions", "（其實 (x±y)²≥0 直接給 −2≤xy≤2）", "（例如 x²+y²＝4 時，(x±y)²≥0 直接給 −2≤xy≤2）"),
-    "技-05": ("move", "（疊合）", "（疊合）；相減時令 $t=\\sin x-\\cos x$，$\\sin x\\cos x=\\frac{1-t^2}{2}$，範圍一樣是 $[-\\sqrt2,\\sqrt2]$"),
-}
+# Corrections found by the independent check (12/15) were copied into the
+# student's own notes on 12/15, so nothing is left to patch here.
+NOTE_FIX = {}
+TECH_FIX = {}
 # n20 is three topics; cards n20#1..#3 take one part each.
 N20_SPLIT = ["旋轉、鏡射：誰乘誰＝什麼，先推，不急著乘", "轉移矩陣"]
 N20_POWER = ("・$A$ 是 → $A^2$、$A^3$ 一定是\n"
